@@ -1,0 +1,79 @@
+#navbar{
+  height:80px;
+  background-color:#fff;
+  border-bottom: 1px solid black;
+  display:flex;
+  padding:20px 30px 20px 30px;
+  align-items: center;
+  justify-content: space-between;
+}
+*{margin:0;
+padding:0}
+
+#logo{
+  height:70px
+}
+#demo{
+  height:45px;
+  width:160px;
+  background-color: #142E62;
+  color:white;
+  border-radius:5px;
+  font-family: "Bungee", sans-serif;
+  transition: transform 0.5s ease;
+}
+#demo:hover{
+  background:none;
+  border: 2px solid #142E62;
+  color:#142E62;
+  transform: scale(1.1);
+}
+#main{
+  height:500px;
+  background:url('./assets/mimg.png');
+  background-repeat: no-repeat;
+  background-position:center;
+  background-size: cover;
+  padding:50px;
+  display: flex;
+  flex-direction: column;
+  color: white;
+    font-family: 'Inter', sans-serif;
+  gap:30px;
+}
+#bold{
+  font-family: 'Inter', sans-serif;
+  color:white;
+  font-size: 70px;
+  margin-top: 30px;
+}
+#n>img{
+height:50px;
+border-radius: 50%;
+}
+#n{
+  display: flex;
+  gap:10px;
+  align-items: center;
+
+}
+#subs{
+  display: flex;
+  gap:30px
+}
+#book{
+  height:40px;
+  width:200px;
+  color:white;
+  background-color: #f4c402;
+  border-radius: 5px;
+    transition: background 0.5s ease;
+    font-weight: bold;
+
+}
+#book:hover{
+  background:none;
+  border: 2px solid #f4c402;
+  color:#f4c402;
+ 
+}
